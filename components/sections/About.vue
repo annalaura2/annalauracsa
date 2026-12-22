@@ -37,7 +37,7 @@
         :visibleOnce="{ opacity: 1, y: 0 }"
         :duration="800"
       >
-        <img src="../../assets/images/rafaelffz-notebook.png" alt="boy holding laptop" class="w-3/4 rounded-full" />
+        <img src="../../assets/images/foto-notebook.png" alt="boy holding laptop" class="w-3/4 rounded-full" />
       </div>
     </div>
 

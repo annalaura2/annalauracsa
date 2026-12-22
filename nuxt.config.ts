@@ -19,7 +19,7 @@ export default defineNuxtConfig({
       ],
       link: [
         { rel: "icon", type: "image/x-icon", href: "/favicon.svg" },
-        { rel: "canonical", href: "https://rafaelffz.vercel.app" },
+        { rel: "canonical", href: "https://annalauracsa.vercel.app/" },
       ],
     },
   },

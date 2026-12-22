@@ -12,7 +12,7 @@ useSeoMeta({
   description: "Olá! Eu sou a Anna, uma desenvolvedora full-stack.",
   ogDescription: "Conheça meu trabalho como desenvolvedora.",
   ogType: "website",
-  ogUrl: "https://rafaelffz.vercel.app",
+  ogUrl: "https://annalauracsa.vercel.app/",
   ogLocale: "pt_BR",
 });
 </script>
