@@ -96,5 +96,10 @@ const projects = ref<Project[]>([
     repoLink: "https://github.com/annalaura2/API-Cadastro",
     stacks: ["backend", "java", "springboot"],
   },
+   {
+    title: "REST API",
+    repoLink: "https://github.com/annalaura2/AllInOneAspNet",
+    stacks: ["backend", "c#", "rest API", "learn", "artigo"],
+  },
 ]);
 </script>
