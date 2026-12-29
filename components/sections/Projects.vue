@@ -99,7 +99,7 @@ const projects = ref<Project[]>([
    {
     title: "REST API",
     repoLink: "https://github.com/annalaura2/AllInOneAspNet",
-    stacks: ["backend", "c#", "rest API", "learn", "artigo"],
+    stacks: ["c#", "rest API","artigo"],
   },
 ]);
 </script>
