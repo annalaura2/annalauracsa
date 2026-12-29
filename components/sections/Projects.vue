@@ -91,5 +91,10 @@ const projects = ref<Project[]>([
     repoLink: "https://github.com/annalaura2/spotify-clone",
     stacks: ["front-end"],
   },
+  {
+    title: "API - Cadastro",
+    repoLink: "https://github.com/annalaura2/API-Cadastro",
+    stacks: ["backend", "java", "springboot"],
+  },
 ]);
 </script>
